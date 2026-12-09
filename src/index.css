@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-destructive: var(--destructive);
+  --color-lumesec: var(--lumesec);
+  --color-lumesec-foreground: var(--lumesec-foreground);
+  --color-lumesec-soft: var(--lumesec-soft);
+  --color-lumesec-shine: var(--lumesec-shine);
+  --color-lumesec-glint: var(--lumesec-glint);
+  --color-lumesec-success: var(--lumesec-success);
+  --color-lumesec-warning: var(--lumesec-warning);
+  --color-lumesec-info: var(--lumesec-info);
+}
+
+:root {
+  --background: #fafafa;
+  --foreground: #09090b;
+  --card: #ffffff;
+  --card-foreground: #09090b;
+  --border: #e4e4e7;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  --destructive: #ef4444;
+  --lumesec: #6219f3;
+  --lumesec-foreground: #fafafa;
+  --lumesec-soft: #a685ff;
+  --lumesec-shine: #3f12b0;
+  --lumesec-glint: #c9bdff;
+  --lumesec-success: #00a14b;
+  --lumesec-warning: #d97706;
+  --lumesec-info: #1e40af;
+}
+
+.dark {
+  --background: #060609;
+  --foreground: #fafafa;
+  --card: #0e0e14;
+  --card-foreground: #fafafa;
+  --border: #27272f;
+  --muted: #18181f;
+  --muted-foreground: #a1a1aa;
+  --destructive: #f87171;
+  --lumesec: #8654fb;
+  --lumesec-foreground: #fafafa;
+  --lumesec-soft: #a685ff;
+  --lumesec-shine: #ffffff;
+  --lumesec-glint: #ffffff;
+  --lumesec-success: #00c758;
+  --lumesec-warning: #eeb154;
+  --lumesec-info: #4ab8e8;
+}
